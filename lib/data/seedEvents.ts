@@ -1,0 +1,25 @@
+import type { EventRecord } from "@/types";
+
+export const SEED_EVENTS: EventRecord[] = [
+  { id: "E001", name: "Small Jazz Night at Unterfahrt", cost: 15, time: "evening", capacity: true, group: "small", tags: ["music", "calm", "cozy", "indoor"], energy: "low", lat: 48.1319, lon: 11.5897, source: "munich" },
+  { id: "E002", name: "Viktualienmarkt Food Walk", cost: 30, time: "evening", capacity: true, group: "large", tags: ["food", "outdoor", "social"], energy: "high", lat: 48.1351, lon: 11.5763, source: "munich" },
+  { id: "E003", name: "Lenbachhaus Art Workshop", cost: 20, time: "evening", capacity: true, group: "small", tags: ["art", "calm", "creative", "focused"], energy: "low", lat: 48.1466, lon: 11.5637, source: "munich" },
+  { id: "E004", name: "Glockenbach Club Night", cost: 25, time: "night", capacity: true, group: "large", tags: ["music", "party", "social"], energy: "high", lat: 48.1281, lon: 11.5737, source: "munich" },
+  { id: "E005", name: "Gasteig Library Meetup", cost: 0, time: "evening", capacity: true, group: "small", tags: ["books", "calm", "focused", "social"], energy: "low", lat: 48.1310, lon: 11.5914, source: "munich" },
+  { id: "E006", name: "Schwabing Pottery Studio", cost: 18, time: "afternoon", capacity: true, group: "small", tags: ["art", "creative", "calm"], energy: "low", lat: 48.1620, lon: 11.5868, source: "munich" },
+  { id: "E007", name: "Hofgarten Board Games", cost: 10, time: "evening", capacity: true, group: "small", tags: ["games", "social", "cozy", "calm"], energy: "medium", lat: 48.1428, lon: 11.5795, source: "munich" },
+  { id: "E008", name: "Olympiapark Open-Air Concert", cost: 22, time: "evening", capacity: true, group: "large", tags: ["music", "outdoor", "active", "social"], energy: "high", lat: 48.1755, lon: 11.5518, source: "munich" },
+  { id: "E009", name: "Pinakothek Late Opening", cost: 12, time: "evening", capacity: true, group: "small", tags: ["art", "museum", "curious", "calm", "indoor"], energy: "low", lat: 48.1483, lon: 11.5700, source: "munich" },
+  { id: "E010", name: "Rio Filmpalast Screening", cost: 8, time: "evening", capacity: false, group: "small", tags: ["film", "calm", "indoor"], energy: "low", lat: 48.1293, lon: 11.5893, source: "munich" },
+  { id: "E011", name: "English Garden Picnic Circle", cost: 6, time: "afternoon", capacity: true, group: "medium", tags: ["food", "outdoor", "active", "calm"], energy: "medium", lat: 48.1519, lon: 11.5921, source: "munich" },
+  { id: "E012", name: "Muffatwerk Indie Night", cost: 19, time: "night", capacity: true, group: "large", tags: ["music", "party", "social"], energy: "high", lat: 48.1325, lon: 11.5899, source: "munich" },
+  { id: "E013", name: "Museum Brandhorst Sketch Hour", cost: 9, time: "afternoon", capacity: true, group: "small", tags: ["art", "museum", "creative", "curious", "calm"], energy: "low", lat: 48.1482, lon: 11.5736, source: "munich" },
+  { id: "E014", name: "Isar Sunset Walk", cost: 0, time: "morning", capacity: true, group: "solo", tags: ["outdoor", "active", "photography", "calm"], energy: "low", lat: 48.1237, lon: 11.5838, source: "munich" },
+  { id: "E015", name: "Bellevue di Monaco Community Dinner", cost: 7, time: "evening", capacity: true, group: "medium", tags: ["food", "social", "indoor"], energy: "medium", lat: 48.1328, lon: 11.5750, source: "munich" },
+  { id: "E016", name: "HFF Student Film Talk", cost: 4, time: "evening", capacity: true, group: "small", tags: ["film", "creative", "curious", "calm"], energy: "low", lat: 48.1535, lon: 11.5634, source: "munich" },
+  { id: "E017", name: "Monopteros Morning Reading", cost: 0, time: "morning", capacity: true, group: "solo", tags: ["books", "outdoor", "focused", "calm"], energy: "low", lat: 48.1508, lon: 11.5929, source: "munich" },
+  { id: "E018", name: "VHS Language Cafe", cost: 6, time: "afternoon", capacity: true, group: "small", tags: ["language", "books", "social", "curious"], energy: "medium", lat: 48.1348, lon: 11.5660, source: "munich" },
+  { id: "E019", name: "Nymphenburg Photo Walk", cost: 0, time: "morning", capacity: true, group: "small", tags: ["photography", "art", "outdoor", "active"], energy: "medium", lat: 48.1583, lon: 11.5033, source: "munich" },
+  { id: "E020", name: "Kammerspiele Theatre Night", cost: 10, time: "night", capacity: true, group: "medium", tags: ["theatre", "creative", "indoor", "curious"], energy: "medium", lat: 48.1376, lon: 11.5815, source: "munich" },
+  { id: "E021", name: "Theresienwiese Roller Meetup", cost: 3, time: "afternoon", capacity: true, group: "large", tags: ["sports", "outdoor", "active", "social"], energy: "high", lat: 48.1314, lon: 11.5497, source: "munich" },
+];
